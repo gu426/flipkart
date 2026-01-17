@@ -1,0 +1,173 @@
+.carousel-control-prev{
+  opacity: 1 !important;
+}
+.arrow-btn1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;
+  color: grey;
+  margin-right: 139px;
+  
+  
+}
+
+.carousel-control-next{
+  opacity: 1 !important;
+}
+.arrow-btn2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;
+  color: grey;
+  margin-left: 139px;
+
+
+}
+
+/* Best of Electronics */
+@media (max-width: 767px) {
+		.carousel-inner .carousel-item > div {
+			display: none;
+		}
+		.carousel-inner .carousel-item > div:first-child {
+			display: block;
+		}
+	}
+
+	.carousel-inner .carousel-item.active,
+	.carousel-inner .carousel-item-next,
+	.carousel-inner .carousel-item-prev {
+		display: flex;
+	}
+
+	/* medium and up screens */
+	@media (min-width: 768px) {
+
+		.carousel-inner .carousel-item-end.active,
+		.carousel-inner .carousel-item-next {
+			transform: translateX(16.667%);
+		}
+
+		.carousel-inner .carousel-item-start.active, 
+		.carousel-inner .carousel-item-prev {
+			transform: translateX(-16.667%);
+		}
+	}
+
+	.carousel-inner .carousel-item-end,
+	.carousel-inner .carousel-item-start { 
+		transform: translateX(0);
+	}
+
+.fixed-img {
+  display: flex;
+  height: 150px;
+  width: 150px;
+  /* border: 1px solid yellow; */
+  flex-wrap: nowrap;
+  
+ 
+  
+}
+.fixed-img img{
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+
+}
+
+.box-size {
+  display: flex;
+  height: 220px;
+  width: 200px;
+  /* border: 1px solid green; */
+  align-items: center;
+  text-align: center;
+
+}
+
+.arrow-btn3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;   /* same as right */
+  color: grey;
+  margin-left: -300px;  /* small tweak just to move closer to edge */
+}
+
+.arrow-btn4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;   /* keep same as left */
+  color: grey;
+  margin-right: -300px;  /* instead of margin-left:300px */
+}
+
+.carousel-dabba {
+  display: flex; 
+  justify-content: center;
+  text-align: center;
+}
+
+.arrow-btn5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;   /* same as right */
+  color: grey;
+  margin-left: -300px;  /* small tweak just to move closer to edge */
+}
+
+.arrow-btn6 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 90px;
+  width: 50px;   /* keep same as left */
+  color: grey;
+  margin-right: -300px;  /* instead of margin-left:300px */
+}
+
+.card {
+    border: none !important;   /* removes border */
+    
+}
+
+
+.box-img-item{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.box-img-item img {
+    height: 80%;
+    width: 80%;
+    object-fit: contain;
+}
+
+.h-80 {
+  height: 80% !important;
+}
+
+.card-img-top{
+    height: 100px;
+    width: 100px;
+}
